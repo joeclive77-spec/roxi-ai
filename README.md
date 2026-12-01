@@ -22,7 +22,7 @@ plus an Expo (React Native) mobile client.
 ## Repo layout
 
 ```
-roxi-ai/
+jc-ai/
 ├── backend/                 # FastAPI streaming API
 │   ├── app/routes/          #   chat (SSE), media (image/tts/stt)
 │   ├── app/services/        #   search (Tavily), llm, openai_client, usage
